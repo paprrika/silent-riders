@@ -5,3 +5,4 @@
 - 2023-10-04: wire up wallet connect
 - 2023-10-04: add CI workflow
 - 2023-10-04: bump dependency versions
+- 2023-10-05: add initial project scaffold
