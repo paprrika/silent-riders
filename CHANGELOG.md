@@ -10,3 +10,4 @@
 - 2023-11-07: document deployment steps
 - 2023-11-08: add initial project scaffold
 - 2023-11-08: add tests for the allowlist
+- 2023-11-08: wire up wallet connect
