@@ -8,3 +8,4 @@
 - 2023-10-05: add initial project scaffold
 - 2023-11-06: add CI workflow
 - 2023-11-07: document deployment steps
+- 2023-11-08: add initial project scaffold
