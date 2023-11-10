@@ -11,3 +11,4 @@
 - 2023-11-08: add initial project scaffold
 - 2023-11-08: add tests for the allowlist
 - 2023-11-08: wire up wallet connect
+- 2023-11-10: tweak gas limits in config
