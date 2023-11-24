@@ -13,3 +13,4 @@
 - 2023-11-08: wire up wallet connect
 - 2023-11-10: tweak gas limits in config
 - 2023-11-22: add metadata generation script
+- 2023-11-24: add pinata upload helper
