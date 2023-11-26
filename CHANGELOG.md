@@ -14,3 +14,4 @@
 - 2023-11-10: tweak gas limits in config
 - 2023-11-22: add metadata generation script
 - 2023-11-24: add pinata upload helper
+- 2023-11-26: add collection config
