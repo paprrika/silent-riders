@@ -17,3 +17,4 @@
 - 2023-11-26: add collection config
 - 2023-11-28: style landing page
 - 2023-11-28: clean up unused imports
+- 2023-11-28: add batch mint support
