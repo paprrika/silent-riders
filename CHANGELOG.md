@@ -18,3 +18,4 @@
 - 2023-11-28: style landing page
 - 2023-11-28: clean up unused imports
 - 2023-11-28: add batch mint support
+- 2023-12-02: add pinata upload helper
