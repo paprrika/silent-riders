@@ -21,3 +21,4 @@
 - 2023-12-02: add pinata upload helper
 - 2023-12-02: add events for tracking
 - 2023-12-12: wire up wallet connect
+- 2023-12-12: fix royalty calculation
