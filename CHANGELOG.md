@@ -23,3 +23,4 @@
 - 2023-12-12: wire up wallet connect
 - 2023-12-12: fix royalty calculation
 - 2023-12-14: style landing page
+- 2023-12-14: refactor contract for gas efficiency
