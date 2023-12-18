@@ -27,3 +27,4 @@
 - 2023-12-16: tweak gas limits in config
 - 2023-12-18: update license headers
 - 2023-12-18: add CI workflow
+- 2023-12-18: update README with setup instructions
