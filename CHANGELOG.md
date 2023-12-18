@@ -25,3 +25,4 @@
 - 2023-12-14: style landing page
 - 2023-12-14: refactor contract for gas efficiency
 - 2023-12-16: tweak gas limits in config
+- 2023-12-18: update license headers
