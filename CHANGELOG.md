@@ -29,3 +29,4 @@
 - 2023-12-18: add CI workflow
 - 2023-12-18: update README with setup instructions
 - 2023-12-19: add whitelist merkle verification
+- 2023-12-20: add batch mint support
