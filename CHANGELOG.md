@@ -31,3 +31,4 @@
 - 2023-12-19: add whitelist merkle verification
 - 2023-12-20: add batch mint support
 - 2023-12-20: optimize tokenURI loop
+- 2023-12-23: update README with setup instructions
