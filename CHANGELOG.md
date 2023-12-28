@@ -34,3 +34,4 @@
 - 2023-12-23: update README with setup instructions
 - 2023-12-25: wire up wallet connect
 - 2023-12-25: clean up unused imports
+- 2023-12-28: update contract compiler
