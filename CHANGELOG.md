@@ -35,3 +35,4 @@
 - 2023-12-25: wire up wallet connect
 - 2023-12-25: clean up unused imports
 - 2023-12-28: update contract compiler
+- 2023-12-30: add collection config
