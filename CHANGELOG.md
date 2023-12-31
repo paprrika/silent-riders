@@ -36,3 +36,4 @@
 - 2023-12-25: clean up unused imports
 - 2023-12-28: update contract compiler
 - 2023-12-30: add collection config
+- 2023-12-31: configure hardhat network
