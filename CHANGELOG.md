@@ -37,3 +37,4 @@
 - 2023-12-28: update contract compiler
 - 2023-12-30: add collection config
 - 2023-12-31: configure hardhat network
+- 2024-01-02: add collection config
