@@ -39,3 +39,4 @@
 - 2023-12-31: configure hardhat network
 - 2024-01-02: add collection config
 - 2024-01-02: add collection config
+- 2024-01-03: add opensea metadata fields
