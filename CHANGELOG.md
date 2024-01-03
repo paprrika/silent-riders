@@ -40,3 +40,4 @@
 - 2024-01-02: add collection config
 - 2024-01-02: add collection config
 - 2024-01-03: add opensea metadata fields
+- 2024-01-03: add pinata upload helper
