@@ -42,3 +42,4 @@
 - 2024-01-03: add opensea metadata fields
 - 2024-01-03: add pinata upload helper
 - 2024-01-03: add metadata generation script
+- 2024-01-04: add events for tracking
