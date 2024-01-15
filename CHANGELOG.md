@@ -45,3 +45,4 @@
 - 2024-01-04: add events for tracking
 - 2024-01-04: refactor contract for gas efficiency
 - 2024-01-04: add collection config
+- 2024-01-15: add metadata generation script
