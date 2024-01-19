@@ -48,3 +48,4 @@
 - 2024-01-15: add metadata generation script
 - 2024-01-15: add initial project scaffold
 - 2024-01-15: add metadata generation script
+- 2024-01-19: update README with setup instructions
