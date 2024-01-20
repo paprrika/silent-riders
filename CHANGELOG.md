@@ -53,3 +53,4 @@
 - 2024-01-19: fix nonce handling in mint
 - 2024-01-20: add .env.example
 - 2024-01-20: add whitelist merkle verification
+- 2024-01-20: add pinata upload helper
