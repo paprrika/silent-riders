@@ -51,3 +51,4 @@
 - 2024-01-19: update README with setup instructions
 - 2024-01-19: add frontend skeleton
 - 2024-01-19: fix nonce handling in mint
+- 2024-01-20: add .env.example
