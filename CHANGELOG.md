@@ -54,3 +54,4 @@
 - 2024-01-20: add .env.example
 - 2024-01-20: add whitelist merkle verification
 - 2024-01-20: add pinata upload helper
+- 2024-01-21: style landing page
