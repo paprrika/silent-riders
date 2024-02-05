@@ -56,3 +56,4 @@
 - 2024-01-20: add pinata upload helper
 - 2024-01-21: style landing page
 - 2024-01-21: document deployment steps
+- 2024-02-05: optimize tokenURI loop
