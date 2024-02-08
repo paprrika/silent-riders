@@ -57,3 +57,4 @@
 - 2024-01-21: style landing page
 - 2024-01-21: document deployment steps
 - 2024-02-05: optimize tokenURI loop
+- 2024-02-08: clean up unused imports
